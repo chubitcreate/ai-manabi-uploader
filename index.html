@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIまなび Uploader</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  .hero { max-width:960px; margin:0 auto; padding:56px 32px 28px; display:grid; grid-template-columns:1fr 300px; gap:40px; align-items:center; }
+  .eyebrow { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+             color:var(--coral); background:#FFEDE8; padding:3px 10px; border-radius:99px; }
+  .hero h1 { font-size:40px; line-height:1.2; margin:14px 0 12px; }
+  .hero p { color:var(--muted); font-size:16px; margin:0; max-width:520px; }
+  .yt { background:#fff; border-radius:14px; box-shadow:0 2px 14px rgba(20,26,46,.08); padding:18px 18px 14px; text-align:center; }
+  .yt a { display:block; }
+  .yt img { width:100%; height:auto; display:block; }
+  .yt small { display:block; color:var(--muted); font-size:12px; line-height:1.5; margin-top:6px; }
+  .steps { max-width:960px; margin:0 auto; padding:8px 32px 8px; display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .card { background:#fff; border-radius:14px; box-shadow:0 2px 14px rgba(20,26,46,.06); padding:18px 18px 16px; }
+  .card b { display:flex; align-items:center; justify-content:center; width:28px; height:28px; border-radius:8px;
+            background:var(--cobalt); color:#fff; font-size:14px; margin-bottom:10px; }
+  .card h3 { font-size:15px; margin:0 0 4px; }
+  .card p { font-size:13px; color:var(--muted); margin:0; line-height:1.6; }
+  .note { max-width:960px; margin:20px auto 0; padding:0 32px; }
+  .note div { background:#fff; border-left:4px solid var(--cobalt); border-radius:10px; padding:14px 18px; font-size:14px;
+              box-shadow:0 2px 14px rgba(20,26,46,.05); }
+  .legal { max-width:960px; margin:20px auto 0; padding:0 32px; font-size:14px; }
+  .legal a { font-weight:600; }
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="index.html"><img src="icon.png" alt="">AIまなび Uploader</a>
+  <nav class="nav"><a href="index.html" aria-current="page">Home</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</div></header>
+
+<section class="hero">
+  <div>
+    <span class="eyebrow">Private single-user tool</span>
+    <h1>AIまなび Uploader</h1>
+    <p>A private tool used only by the owner of the YouTube channel <span style="white-space:nowrap">“AIの使い方を学びたい”</span>. After the owner reviews and approves each finished episode, it uploads the videos to the owner’s own channel with YouTube API Services.</p>
+  </div>
+  <div class="yt">
+    <a href="https://www.youtube.com/@pelippers" title="AIの使い方を学びたい on YouTube"><img src="developed-with-youtube.png" alt="Developed with YouTube"></a>
+    <small>Uploads to YouTube with the YouTube Data API v3</small>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="card"><b>1</b><h3>Review and approve</h3><p>The owner watches the finished main video and Short and approves them.</p></div>
+  <div class="card"><b>2</b><h3>Upload the main video</h3><p>videos.insert uploads it to the owner’s channel with its title, description and tags.</p></div>
+  <div class="card"><b>3</b><h3>Thumbnail and playlist</h3><p>thumbnails.set adds the thumbnail; the video is added to a genre playlist.</p></div>
+  <div class="card"><b>4</b><h3>Upload the Short</h3><p>The Short is uploaded with a link to the main video and added to the same playlist.</p></div>
+</section>
+
+<section class="note"><div>
+  Only the owner uses this tool, and it only uploads to the owner’s own channel. It does not access, collect or share any viewer or other user data. Nothing is uploaded without the owner’s approval.
+</div></section>
+
+<section class="legal">
+  Read the <a href="privacy-policy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a>. By using this application you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+</section>
+
+<footer class="foot">
+  <span>© 2026 AIの使い方を学びたい</span>
+  <a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
+  <a class="sp" href="mailto:pelipper.create@gmail.com">pelipper.create@gmail.com</a>
+</footer>
+</body>
+</html>
